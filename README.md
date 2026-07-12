@@ -107,7 +107,6 @@ I love building end-to-end web applications — from scalable backends to clean,
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=abhirawat03&color=58a6ff&style=for-the-badge&label=PROFILE+VIEWS)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,50:1a1a2e,100:0d1117&height=120&section=footer" alt="footer" />
 
